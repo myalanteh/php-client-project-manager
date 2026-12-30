@@ -1,38 +1,41 @@
 # PHP Client Project Manager
 
-A simple PHP portfolio project for managing freelance client projects, budgets, and statuses.
+> Php Client Project Manager — sample project by Alan Teh (MyAlanteh)
 
-## Features
+## Overview
 
-- Add client projects
-- Track project status
-- Track project budget
-- Display total budget
-- Basic form validation
-- XSS-safe output with `htmlspecialchars`
-- Uses PHP sessions for demo storage
+Php Client Project Manager — sample project by Alan Teh (MyAlanteh). This repository is a **sample project** demonstrating practical PHP, MySQL work by [Alan Teh — MyAlanteh](https://github.com/myalanteh).
 
-## Technologies
+## What is inside
 
-- PHP
-- HTML
-- CSS
-- Sessions
+| File / folder | Purpose |
+| --- | --- |
+| `LICENSE` | Licence |
+| `index.php` | Main entry point |
+| `style.css` | Styles |
 
-## How to Run
+## Tech stack
 
-Use PHP built-in server:
+`PHP`, `MySQL`
 
-```bash
-php -S localhost:8000
-```
+## Getting started
 
-Then open:
+Upload the PHP files to a PHP 8+ host or include the plugin/theme folder in your WordPress installation as its README instructs.
 
-```text
-http://localhost:8000
-```
+## Notes
 
-## Portfolio Use
+- Sample/demonstration code: review and adapt before using it in production.
+- No warranty is provided. Third-party assets, plugins and trademarks belong to their respective owners.
+- Screenshots and live examples of related work: [myalanteh.site/services](https://myalanteh.site/services).
 
-This project demonstrates PHP form handling, session storage, data validation, and a clean admin-style interface.
+## About the developer
+
+**Alan Teh — MyAlanteh** · WordPress · CRM · Automation · PHP · Cloudflare
+
+- Website: https://myalanteh.site
+- Custom work and quotes: https://myalanteh.site/services
+- Email: support@myalanteh.site
+
+## Licence
+
+All rights reserved by the author unless a `LICENSE` file in this repository states otherwise.
